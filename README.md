@@ -2,7 +2,7 @@
 
 Erdős Problem #54 asks how sparse a $2$-Ramsey complete set of positive integers can be. The asymptotic order $\Theta(r(\log N)^2)$ for all $r \ge 2$ was settled probabilistically by Conlon, Fox, and Pham (2021, arXiv:2104.14766).
 
-This package gives a hand-proved, **explicit (deterministic, closed-form)** construction of single-block $r$-Ramsey covering sets $E_M^{(r)}$ of size $O_r(M^{r+1})$ and strictly increasing $r$-Ramsey complete sets $A_r = \bigcup_{M \ge M_0(r)} E_M^{(r)}$ with counting function $|A_r \cap [1, N]| \le \frac{c_L(r)}{r!}(\log_2 N)^{r+2}$ for every integer $r \ge 2$ (along with explicit $O_r((\log N)^{r+1})$ Spencer-type sure-sum sets).
+This package gives a hand-proved, **explicit (deterministic, closed-form)** construction of single-block $r$-Ramsey covering sets $E_M^{(r)}$ of size $O_r(M^{r+1})$ and strictly increasing $r$-Ramsey complete sets $A_r = \bigcup_{M \ge M_0(r)} E_M^{(r)}$ with counting function $|A_r \cap [1, N]| \le \frac{c_L(r)}{r!}(\log_2 N)^{r+2}$ for every integer $r \ge 2$ (for $r = 2$ this is a factor $\log N$ worse than Burr and Erdős's set, and the threshold $N_0(r)$ is of order at least $2^W$, $W$ as in `PROOF.md`; along with explicit $O_r((\log N)^{r+1})$ Spencer-type sure-sum sets).
 
 ## Contents
 - `PROOF.md`: Complete, self-contained hand proof of Theorems 1–2, Corollary 3, and Lemmas 1–6.

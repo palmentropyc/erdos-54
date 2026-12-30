@@ -27,4 +27,4 @@ Run `sh run_all.sh` (~17 s). It runs `code/verify_primary.py` and `code/verify_i
 The problem and asymptotic $\Theta(r(\log N)^2)$ resolution are due to Burr–Erdős (1985) and Conlon–Fox–Pham (2021). We invoke Kneser's theorem (via DeVos, arXiv:1303.3539) and Graham's lemma (via Conlon–Fox–Pham, Lemma 2.1).
 
 ### Status
-Partial result next to solved Erdős Problem #54: explicit polylogarithmic $r$-Ramsey complete sets and single-block $r$-Ramsey covering sets for all $r \ge 2$ (gap remains to the probabilistic $O(r(\log N)^2)$, and for $r=2$ Burr–Erdős's bound is $O((\log N)^3)$).
+Partial result next to solved Erdős Problem #54: explicit polylogarithmic $r$-Ramsey complete sets and single-block $r$-Ramsey covering sets for all $r \ge 2$ (gap remains to the probabilistic $O(r(\log N)^2)$, and for $r=2$ Burr–Erdős's bound is $O((\log N)^3)$; $N_0(r) \ge 2^W$ is enormous).
